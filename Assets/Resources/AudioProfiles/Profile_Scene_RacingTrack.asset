@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71f7d7d3a2d579e46b1f7478dd33d5a2, type: 3}
+  m_Name: Profile_Scene_RacingTrack
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSystem.EnvironmentAudioProfile
+  environmentSceneName: Scene_RacingTrack
+  environmentDisplayName: Racing Track
+  bgmClip: {fileID: 8300000, guid: ffcb470685dc0034ebc72b4a575320a5, type: 3}
+  bgmBaseVolume: 0.3
+  bgmFadeInSeconds: 2
+  bgmFadeOutSeconds: 1.5
+  ambientBedClip: {fileID: 8300000, guid: a0ec305111e36664d84f8660f3089e43, type: 3}
+  ambientBedDayVolume: 0.12
+  ambientBedNightVolume: 0.14
+  spatialSounds:
+  - label: Porsche_StartGrid_Engine
+    clip: {fileID: 8300000, guid: ffe0f51807d3f4946a7faec92f1d845b, type: 3}
+    category: 5
+    worldPosition: {x: 60.1, y: 0.5, z: 2.5}
+    baseVolume: 0.52
+    minDistance: 12
+    maxDistance: 160
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 40
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 1.05
+    nightWeight: 0.35
+  - label: Track_Turn_Car_North
+    clip: {fileID: 8300000, guid: ffe0f51807d3f4946a7faec92f1d845b, type: 3}
+    category: 5
+    worldPosition: {x: -18.5, y: 8, z: 170}
+    baseVolume: 0.48
+    minDistance: 18
+    maxDistance: 240
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 45
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 1
+    nightWeight: 0.3
+  - label: Grandstand_Crowd_Cheers
+    clip: {fileID: 8300000, guid: d150e7ce8b4483140a79d3b9965e3ba5, type: 3}
+    category: 7
+    worldPosition: {x: 42.7, y: 7.3, z: -11.1}
+    baseVolume: 0.42
+    minDistance: 12
+    maxDistance: 130
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 65
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 1
+    nightWeight: 0.2
+  - label: Woods_Hillside_Birds
+    clip: {fileID: 8300000, guid: 1da93aafca645814aa3eb7dd93a7edef, type: 3}
+    category: 0
+    worldPosition: {x: 70, y: 3, z: 29.6}
+    baseVolume: 0.38
+    minDistance: 15
+    maxDistance: 140
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 60
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 1
+    nightWeight: 0
+  - label: Lakeside_Water_Edge
+    clip: {fileID: 8300000, guid: 9e3ea137c10bbe44eb239e7bf4dcd32b, type: 3}
+    category: 2
+    worldPosition: {x: -222.2, y: -0.5, z: 90.1}
+    baseVolume: 0.45
+    minDistance: 30
+    maxDistance: 300
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 80
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0.75
+    nightWeight: 1.05
+  - label: Woods_Night_Crickets
+    clip: {fileID: 8300000, guid: 64bcd8c7a511ab54a8274e39905d225c, type: 3}
+    category: 1
+    worldPosition: {x: 70, y: 1.5, z: 29.6}
+    baseVolume: 0.4
+    minDistance: 15
+    maxDistance: 140
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 65
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0
+    nightWeight: 1.1

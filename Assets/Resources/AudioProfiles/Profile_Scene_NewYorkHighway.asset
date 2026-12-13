@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71f7d7d3a2d579e46b1f7478dd33d5a2, type: 3}
+  m_Name: Profile_Scene_NewYorkHighway
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSystem.EnvironmentAudioProfile
+  environmentSceneName: Scene_NewYorkHighway
+  environmentDisplayName: New York Highway
+  bgmClip: {fileID: 8300000, guid: 7334a7b84687d3a478cfa4d2763471fe, type: 3}
+  bgmBaseVolume: 0.3
+  bgmFadeInSeconds: 2
+  bgmFadeOutSeconds: 1.5
+  ambientBedClip: {fileID: 8300000, guid: e253f24a1b4e2a349bad3b62249b24d2, type: 3}
+  ambientBedDayVolume: 0.14
+  ambientBedNightVolume: 0.09
+  spatialSounds:
+  - label: Highway_Traffic_Main
+    clip: {fileID: 8300000, guid: 823a798841a1c3a4fbc2b77b555dabd3, type: 3}
+    category: 4
+    worldPosition: {x: -177.4, y: 17.9, z: 63.8}
+    baseVolume: 0.55
+    minDistance: 40
+    maxDistance: 450
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 60
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 1.05
+    nightWeight: 0.5
+  - label: NYC_Road_Traffic_North
+    clip: {fileID: 8300000, guid: 823a798841a1c3a4fbc2b77b555dabd3, type: 3}
+    category: 4
+    worldPosition: {x: -36.2, y: 29, z: 221.1}
+    baseVolume: 0.45
+    minDistance: 40
+    maxDistance: 420
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 60
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 1
+    nightWeight: 0.45
+  - label: Harbor_Shore_Waves
+    clip: {fileID: 8300000, guid: 9e3ea137c10bbe44eb239e7bf4dcd32b, type: 3}
+    category: 2
+    worldPosition: {x: -220, y: -15, z: -33.7}
+    baseVolume: 0.48
+    minDistance: 50
+    maxDistance: 520
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 80
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0.85
+    nightWeight: 1.1
+  - label: Embankment_Trees_Birds
+    clip: {fileID: 8300000, guid: 09a12be492a696544907c390e9f3ff67, type: 3}
+    category: 0
+    worldPosition: {x: 153.8, y: 9.5, z: 50.2}
+    baseVolume: 0.36
+    minDistance: 30
+    maxDistance: 260
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 55
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 1
+    nightWeight: 0
+  - label: Bridge_Wind_Gusts
+    clip: {fileID: 8300000, guid: a0ec305111e36664d84f8660f3089e43, type: 3}
+    category: 3
+    worldPosition: {x: 724.4, y: 24.2, z: 77.6}
+    baseVolume: 0.38
+    minDistance: 80
+    maxDistance: 850
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 90
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0.8
+    nightWeight: 1

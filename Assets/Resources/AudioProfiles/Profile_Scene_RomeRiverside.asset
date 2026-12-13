@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71f7d7d3a2d579e46b1f7478dd33d5a2, type: 3}
+  m_Name: Profile_Scene_RomeRiverside
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSystem.EnvironmentAudioProfile
+  environmentSceneName: Scene_RomeRiverside
+  environmentDisplayName: Rome Riverside
+  bgmClip: {fileID: 8300000, guid: 4025e9230fa25bb4f9cc90f8e97c6cc3, type: 3}
+  bgmBaseVolume: 0.34
+  bgmFadeInSeconds: 2
+  bgmFadeOutSeconds: 1.5
+  ambientBedClip: {fileID: 8300000, guid: a0ec305111e36664d84f8660f3089e43, type: 3}
+  ambientBedDayVolume: 0.11
+  ambientBedNightVolume: 0.14
+  spatialSounds:
+  - label: Central_Plaza_Fountain
+    clip: {fileID: 8300000, guid: c8319239dc1b81a47b8a0ea3cf297fb3, type: 3}
+    category: 2
+    worldPosition: {x: -16, y: 18, z: -67.3}
+    baseVolume: 0.62
+    minDistance: 8
+    maxDistance: 125
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 45
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 1
+    nightWeight: 0.85
+  - label: Tiber_River_Flow_North
+    clip: {fileID: 8300000, guid: 73a2dc94e51f7164ab69e072561a8dff, type: 3}
+    category: 2
+    worldPosition: {x: -45, y: 15, z: -60}
+    baseVolume: 0.56
+    minDistance: 14
+    maxDistance: 130
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 75
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0.9
+    nightWeight: 1.05
+  - label: Tiber_River_Flow_South
+    clip: {fileID: 8300000, guid: 73a2dc94e51f7164ab69e072561a8dff, type: 3}
+    category: 2
+    worldPosition: {x: -45, y: 15, z: -100}
+    baseVolume: 0.52
+    minDistance: 14
+    maxDistance: 145
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 75
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0.9
+    nightWeight: 1.05
+  - label: Roman_Brazier_Fire
+    clip: {fileID: 8300000, guid: a319bc19884ca8d408763395fcefa46d, type: 3}
+    category: 6
+    worldPosition: {x: -1.5, y: 19.3, z: -114.3}
+    baseVolume: 0.6
+    minDistance: 5
+    maxDistance: 135
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 35
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0.65
+    nightWeight: 1.25
+  - label: Riverside_Trees_Birds
+    clip: {fileID: 8300000, guid: 09a12be492a696544907c390e9f3ff67, type: 3}
+    category: 0
+    worldPosition: {x: -19.9, y: 20, z: -70.9}
+    baseVolume: 0.42
+    minDistance: 10
+    maxDistance: 125
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 55
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 1.05
+    nightWeight: 0
+  - label: Riverside_Night_Crickets
+    clip: {fileID: 8300000, guid: 64bcd8c7a511ab54a8274e39905d225c, type: 3}
+    category: 1
+    worldPosition: {x: -24, y: 18.5, z: -75}
+    baseVolume: 0.42
+    minDistance: 10
+    maxDistance: 125
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 65
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0
+    nightWeight: 1.15

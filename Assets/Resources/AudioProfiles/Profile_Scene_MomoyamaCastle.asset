@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71f7d7d3a2d579e46b1f7478dd33d5a2, type: 3}
+  m_Name: Profile_Scene_MomoyamaCastle
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSystem.EnvironmentAudioProfile
+  environmentSceneName: Scene_MomoyamaCastle
+  environmentDisplayName: Momoyama Castle
+  bgmClip: {fileID: 8300000, guid: 26cf07d2c2105024c8ac5f398510a1b4, type: 3}
+  bgmBaseVolume: 0.35
+  bgmFadeInSeconds: 2
+  bgmFadeOutSeconds: 1.5
+  ambientBedClip: {fileID: 8300000, guid: a0ec305111e36664d84f8660f3089e43, type: 3}
+  ambientBedDayVolume: 0.12
+  ambientBedNightVolume: 0.14
+  spatialSounds:
+  - label: Castle_Courtyard_Chime
+    clip: {fileID: 8300000, guid: 8fe318d15a4d3cf42add0ef2e407bbb6, type: 3}
+    category: 8
+    worldPosition: {x: 0, y: 3, z: 12}
+    baseVolume: 0.48
+    minDistance: 6
+    maxDistance: 80
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 40
+    loop: 0
+    minIntervalSeconds: 18
+    maxIntervalSeconds: 34
+    dayWeight: 1
+    nightWeight: 0.65
+  - label: Forested_Hill_Birds_West
+    clip: {fileID: 8300000, guid: 1da93aafca645814aa3eb7dd93a7edef, type: 3}
+    category: 0
+    worldPosition: {x: -25, y: 4, z: 18}
+    baseVolume: 0.45
+    minDistance: 8
+    maxDistance: 95
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 55
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 1.1
+    nightWeight: 0
+  - label: Garden_Birds_East
+    clip: {fileID: 8300000, guid: 09a12be492a696544907c390e9f3ff67, type: 3}
+    category: 0
+    worldPosition: {x: 25, y: 4, z: -15}
+    baseVolume: 0.42
+    minDistance: 8
+    maxDistance: 90
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 55
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 1
+    nightWeight: 0
+  - label: Hillside_Foliage_Wind
+    clip: {fileID: 8300000, guid: a0ec305111e36664d84f8660f3089e43, type: 3}
+    category: 3
+    worldPosition: {x: -15, y: 8, z: 35}
+    baseVolume: 0.36
+    minDistance: 10
+    maxDistance: 110
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 85
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0.85
+    nightWeight: 1
+  - label: Garden_Crickets_Night
+    clip: {fileID: 8300000, guid: 64bcd8c7a511ab54a8274e39905d225c, type: 3}
+    category: 1
+    worldPosition: {x: -20, y: 2, z: 12}
+    baseVolume: 0.45
+    minDistance: 8
+    maxDistance: 85
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 65
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0
+    nightWeight: 1.1

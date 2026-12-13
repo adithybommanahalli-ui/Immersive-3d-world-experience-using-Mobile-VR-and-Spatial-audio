@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94a0522f5ec2f5c418bd4ae8bf5dca95, type: 3}
+  m_Name: New_York_Highway_Profile
+  m_EditorClassIdentifier: Assembly-CSharp::EnvironmentSystem.EnvironmentProfile
+  displayName: New York Highway
+  description: An elevated multi-lane highway corridor surrounded by urban skyline
+    vistas.
+  thumbnail: {fileID: 0}
+  prefab: {fileID: -6689036041284674117, guid: 59a63f71533d7e343aa83f32afb613c1, type: 3}
+  glbFileName: New_York_Highway.glb
+  environmentScale: 1
+  environmentOffset: {x: 0, y: 0, z: 0}
+  environmentYRotation: 0
+  spawnPosition: {x: -837.90845, y: -150.61966, z: -4361.835}
+  spawnYRotation: 0
+  eyeHeight: 1.6
+  groundLevel: -152.21967
+  hasWater: 0
+  waterKeywords:
+  - water
+  - river
+  - lake
+  - pond
+  - fountain
+  - stream
+  hasVegetation: 0
+  vegetationKeywords:
+  - tree
+  - leaf
+  - grass
+  - plant
+  - bush
+  - shrub
+  - hedge
+  dayNightCycleDuration: 480
+  sunriseColor: {r: 1, g: 0.65, b: 0.35, a: 1}
+  noonColor: {r: 1, g: 0.96, b: 0.9, a: 1}
+  sunsetColor: {r: 1, g: 0.45, b: 0.2, a: 1}
+  nightColor: {r: 0.08, g: 0.08, b: 0.15, a: 1}
+  maxSunIntensity: 1.5
+  minSunIntensity: 0.05
+  autoGenerateColliders: 1
+  colliderExcludeKeywords:
+  - particle
+  - decal
+  - light
+  - probe
+  - volume
+  farClipPlane: 600
+  shadowDistance: 100

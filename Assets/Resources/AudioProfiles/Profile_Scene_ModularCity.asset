@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71f7d7d3a2d579e46b1f7478dd33d5a2, type: 3}
+  m_Name: Profile_Scene_ModularCity
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSystem.EnvironmentAudioProfile
+  environmentSceneName: Scene_ModularCity
+  environmentDisplayName: Modular City
+  bgmClip: {fileID: 8300000, guid: 9c58ea9923029734d84559d2358d6610, type: 3}
+  bgmBaseVolume: 0.32
+  bgmFadeInSeconds: 2
+  bgmFadeOutSeconds: 1.5
+  ambientBedClip: {fileID: 8300000, guid: e253f24a1b4e2a349bad3b62249b24d2, type: 3}
+  ambientBedDayVolume: 0.12
+  ambientBedNightVolume: 0.07
+  spatialSounds:
+  - label: StreetLights_Traffic_South
+    clip: {fileID: 8300000, guid: 823a798841a1c3a4fbc2b77b555dabd3, type: 3}
+    category: 4
+    worldPosition: {x: -22.8, y: -1.1, z: -27.9}
+    baseVolume: 0.4
+    minDistance: 8
+    maxDistance: 75
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 50
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 1
+    nightWeight: 0.35
+  - label: StreetLights_Hum_West
+    clip: {fileID: 8300000, guid: e253f24a1b4e2a349bad3b62249b24d2, type: 3}
+    category: 4
+    worldPosition: {x: -34.8, y: -0.4, z: -9.5}
+    baseVolume: 0.36
+    minDistance: 8
+    maxDistance: 70
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 60
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0.9
+    nightWeight: 0.6
+  - label: Plaza_Wind_Draft
+    clip: {fileID: 8300000, guid: a0ec305111e36664d84f8660f3089e43, type: 3}
+    category: 3
+    worldPosition: {x: -27.1, y: 3, z: -7.4}
+    baseVolume: 0.28
+    minDistance: 8
+    maxDistance: 75
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 75
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0.7
+    nightWeight: 1
+  - label: Pedestrian_Block_Ambience
+    clip: {fileID: 8300000, guid: d150e7ce8b4483140a79d3b9965e3ba5, type: 3}
+    category: 7
+    worldPosition: {x: -6, y: 1, z: -5.7}
+    baseVolume: 0.26
+    minDistance: 6
+    maxDistance: 55
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 45
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0.95
+    nightWeight: 0.15

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: c45204bd79cb0f94da665632ab59f04f
+  - enabled: 1
+    path: Assets/Scenes/Scene_ModernCity.unity
+    guid: 8181b601788587347a0d6292fdd91a68
+  - enabled: 1
+    path: Assets/Scenes/Scene_ModularCity.unity
+    guid: a52275013813325498c9c5de47f93ed6
+  - enabled: 1
+    path: Assets/Scenes/Scene_MedievalFortress.unity
+    guid: d22f08ec7c0d22c499c0d383b5cd54ae
+  - enabled: 1
+    path: Assets/Scenes/Scene_MomoyamaCastle.unity
+    guid: a780484a3a23e564390e1566c0ffdde6
+  - enabled: 1
+    path: Assets/Scenes/Scene_NewYorkHighway.unity
+    guid: 91114cd400ea22441af092128c844cc9
+  - enabled: 1
+    path: Assets/Scenes/Scene_RacingTrack.unity
+    guid: ad3e18214e3307942ab9f4a3c93bc2ec
+  - enabled: 1
+    path: Assets/Scenes/Scene_RomeRiverside.unity
+    guid: 042cbcfc30e725846b49d43d0ed95b29
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: d8d50f778c1050944b10e270d7f33cf4, type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: 200c7044c3a238344bb7c958823b9463, type: 2}
+    UnityEditor.XR.VisionOS.VisionOSSettings: {fileID: 11400000, guid: 9c5edb1b35ffca542b6aea02f00bd35c, type: 2}
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: a2ec07069b874254498ef17ba2ed440f, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 4b256cdc3167f1941a6a1ddbc1b4aaeb, type: 2}

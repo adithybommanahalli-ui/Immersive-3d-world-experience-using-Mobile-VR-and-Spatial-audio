@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71f7d7d3a2d579e46b1f7478dd33d5a2, type: 3}
+  m_Name: Profile_Scene_MedievalFortress
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSystem.EnvironmentAudioProfile
+  environmentSceneName: Scene_MedievalFortress
+  environmentDisplayName: Medieval Fortress
+  bgmClip: {fileID: 8300000, guid: 973907782bc73794c99309b2f62a9502, type: 3}
+  bgmBaseVolume: 0.34
+  bgmFadeInSeconds: 2
+  bgmFadeOutSeconds: 1.5
+  ambientBedClip: {fileID: 8300000, guid: a0ec305111e36664d84f8660f3089e43, type: 3}
+  ambientBedDayVolume: 0.14
+  ambientBedNightVolume: 0.18
+  spatialSounds:
+  - label: Courtyard_Torches_Fire
+    clip: {fileID: 8300000, guid: a319bc19884ca8d408763395fcefa46d, type: 3}
+    category: 6
+    worldPosition: {x: -23, y: -2.5, z: 15.6}
+    baseVolume: 0.65
+    minDistance: 4
+    maxDistance: 48
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 35
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0.75
+    nightWeight: 1.2
+  - label: Timber_Hearth_Crackling
+    clip: {fileID: 8300000, guid: a319bc19884ca8d408763395fcefa46d, type: 3}
+    category: 6
+    worldPosition: {x: -20.3, y: 0.8, z: 15.7}
+    baseVolume: 0.5
+    minDistance: 3.5
+    maxDistance: 42
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 35
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0.7
+    nightWeight: 1.15
+  - label: Outer_Ramparts_Wind
+    clip: {fileID: 8300000, guid: a0ec305111e36664d84f8660f3089e43, type: 3}
+    category: 3
+    worldPosition: {x: 27, y: 2.5, z: 5.6}
+    baseVolume: 0.42
+    minDistance: 8
+    maxDistance: 80
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 80
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0.8
+    nightWeight: 1.05
+  - label: Fortress_Keep_Crickets_Night
+    clip: {fileID: 8300000, guid: 64bcd8c7a511ab54a8274e39905d225c, type: 3}
+    category: 1
+    worldPosition: {x: -23.4, y: 1, z: 13.8}
+    baseVolume: 0.36
+    minDistance: 8
+    maxDistance: 70
+    vrSpatialBlend: 1
+    normalSpatialBlend: 1
+    spreadAngle: 65
+    loop: 1
+    minIntervalSeconds: 15
+    maxIntervalSeconds: 30
+    dayWeight: 0
+    nightWeight: 1
