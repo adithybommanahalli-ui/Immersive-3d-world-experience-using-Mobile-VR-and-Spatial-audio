@@ -21,3 +21,15 @@ This repository uses **Git LFS** for `.glb` 3D models. After cloning, make sure 
 git lfs install
 git lfs pull
 ```
+
+## Open the project in Unity
+
+1. After pulling the large assets, open the repository root in Unity Hub with the [recorded editor version](ProjectSettings/ProjectVersion.txt).
+2. Open [MainMenu.unity](Assets/Scenes/MainMenu.unity), the first scene in [Build Settings](ProjectSettings/EditorBuildSettings.asset).
+3. Choose an environment to explore. The build includes Modern City, Modular City, Medieval Fortress, Momoyama Castle, New York Highway, Racing Track and Rome Riverside.
+
+For changes to the soundscape, start with the [audio scripts](Assets/Scripts/Audio/). The [control scripts](Assets/Scripts/Controls/) handle navigation and the exploration interface.
+
+## Author
+
+Aditya Basavaraj
