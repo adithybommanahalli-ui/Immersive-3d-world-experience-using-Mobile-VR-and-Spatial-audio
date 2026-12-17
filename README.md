@@ -2,6 +2,12 @@
 
 A Unity Mobile VR (6DoF) & Spatial Audio project built with Unity `6000.5.10f1`.
 
+## Illustrated walkthrough
+
+[![Open a Unity environment and explore it](docs/walkthrough.gif)](https://raw.githubusercontent.com/adithybommanahalli-ui/Immersive-3d-world-experience-using-Mobile-VR-and-Spatial-audio/main/docs/walkthrough.mp4)
+
+[Download the 12-second video with sound (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/Immersive-3d-world-experience-using-Mobile-VR-and-Spatial-audio/main/docs/walkthrough.mp4)
+
 ## Download Android APK
 
 The compiled Android build (`arvr_with_new_ui.apk`) is attached in the **[GitHub Releases](https://github.com/adithybommanahalli-ui/Immersive-3d-world-experience-using-Mobile-VR-and-Spatial-audio/releases)** section of this repository.
